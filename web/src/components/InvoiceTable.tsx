@@ -1,4 +1,4 @@
-import { Invoice } from './InvoiceType.ts';
+import { Invoice } from '../types/InvoiceType.ts';
 import InvoiceRow from './InvoiceRow.tsx';
 
 interface InvoiceTableProps {

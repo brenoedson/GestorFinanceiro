@@ -1,4 +1,4 @@
-import InvoicePage from "./InvoicePage.tsx";
+import InvoicePage from "./pages/InvoicePage.tsx";
 
 import { use, useState } from "react";
 
